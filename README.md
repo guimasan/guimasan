@@ -18,7 +18,7 @@ I am an interdisciplinary developer, researcher and educator working across open
 
 ## Projetos em destaque
 
-- [**Mãe d’Água — IARA**](https://github.com/guimasan/maedagua-iara): monitoramento de qualidade da água com Arduino, sensores, dashboard e calibração TDS.
+- [**Mãe d’Água — IARA**](https://github.com/guimasan/maedagua-iara): monitoramento de qualidade da água com Arduino, sensores, dashboard e calibração TDS ([referência no Fonte Wiki](https://maedagua.fonte.wiki/instrumentoscientificosabertos/)).
 - [**CEDOC/CEACA**](https://github.com/guimasan/cedoc2605): plataforma de acervo e demonstração cultural em WordPress, Tainacan e PHP.
 - [**Ikebana Kit**](https://github.com/guimasan/ikebana): sistema paramétrico OpenSCAD para fabricação de suportes modulares.
 - [**Mãe d’Água — Chicomendes**](https://github.com/guimasan/maedagua-chicomendes): drone aquático open source para monitoramento ambiental.
@@ -45,7 +45,6 @@ I am an interdisciplinary developer, researcher and educator working across open
 
 ## Educação
 
-- Tecnólogo em Gestão Ambiental — Universidade Santa Cecília (2025–em andamento)
 - Licenciatura em Ciências da Natureza — USP (interrompida)
 - Licenciatura em Física — USP (2009–2012)
 - Técnico em Automação Industrial — ETESP
